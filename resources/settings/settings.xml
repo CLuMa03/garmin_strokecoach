@@ -1,0 +1,25 @@
+<resources>
+    <settings>
+        <setting propertyKey="@Properties.avgWindow" title="@Strings.AvgWindowTitle">
+            <settingConfig type="numeric" min="2" max="30" />
+        </setting>
+        <setting propertyKey="@Properties.overlayCount" title="@Strings.OverlayTitle">
+            <settingConfig type="numeric" min="1" max="10" />
+        </setting>
+        <setting propertyKey="@Properties.units" title="@Strings.UnitsTitle">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.UnitsMetric</listEntry>
+                <listEntry value="1">@Strings.UnitsImperial</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.invertSurge" title="@Strings.InvertSurgeTitle">
+            <settingConfig type="boolean" />
+        </setting>
+        <setting propertyKey="@Properties.invertRoll" title="@Strings.InvertRollTitle">
+            <settingConfig type="boolean" />
+        </setting>
+        <setting propertyKey="@Properties.speedCurve" title="@Strings.SpeedCurveTitle">
+            <settingConfig type="boolean" />
+        </setting>
+    </settings>
+</resources>

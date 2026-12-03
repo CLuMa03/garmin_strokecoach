@@ -1,0 +1,2 @@
+# Default layout: sources in ./source, resources in ./resources.
+project.manifest = manifest.xml

@@ -1,0 +1,32 @@
+<resources>
+    <strings>
+        <string id="AppName">StrokeCoach</string>
+
+        <!-- Settings (Garmin Connect / Express) -->
+        <string id="AvgWindowTitle">SPM averaging window (strokes)</string>
+        <string id="OverlayTitle">Curve overlay count (strokes)</string>
+        <string id="UnitsTitle">Units</string>
+        <string id="UnitsMetric">Metric</string>
+        <string id="UnitsImperial">Imperial</string>
+        <string id="InvertSurgeTitle">Invert surge axis</string>
+        <string id="InvertRollTitle">Invert roll direction</string>
+        <string id="SpeedCurveTitle">Show within-stroke speed curve</string>
+
+        <!-- FIT contributions (shown in Garmin Connect for store-installed builds) -->
+        <string id="FitSpmChart">Stroke rate</string>
+        <string id="FitSpmLabel">Stroke rate</string>
+        <string id="FitSpmUnit">spm</string>
+        <string id="FitRollChart">Roll (balance)</string>
+        <string id="FitRollLabel">Roll</string>
+        <string id="FitPitchChart">Pitch (trim)</string>
+        <string id="FitPitchLabel">Pitch</string>
+        <string id="FitDegUnit">deg</string>
+        <string id="FitPeakChart">Peak boat acceleration</string>
+        <string id="FitPeakLabel">Peak accel</string>
+        <string id="FitAccelUnit">m/s2</string>
+        <string id="FitAvgSpmLabel">Avg stroke rate</string>
+        <string id="FitLapSpmLabel">Lap avg stroke rate</string>
+        <string id="FitStrokesLabel">Strokes</string>
+        <string id="FitStrokesUnit">strokes</string>
+    </strings>
+</resources>

@@ -1,0 +1,16 @@
+<resources>
+    <properties>
+        <!-- Rolling SPM average: number of strokes (2..30) -->
+        <property id="avgWindow" type="number">10</property>
+        <!-- Number of strokes averaged for the curve overlay (1..10) -->
+        <property id="overlayCount" type="number">5</property>
+        <!-- 0 = metric (km/h, km), 1 = imperial (mph, mi). Split is always /500 m. -->
+        <property id="units" type="number">0</property>
+        <!-- Flip the surge axis if the automatic sign resolution got it wrong -->
+        <property id="invertSurge" type="boolean">false</property>
+        <!-- Flip roll if the bubble moves the wrong way (sensor handedness) -->
+        <property id="invertRoll" type="boolean">false</property>
+        <!-- Optional complementary-filter boat-speed trace on the curve screen -->
+        <property id="speedCurve" type="boolean">false</property>
+    </properties>
+</resources>

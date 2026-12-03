@@ -1,0 +1,18 @@
+# Build output (rebuilt from source; never commit)
+bin/
+*.prg
+*.prg.debug.xml
+*.iq
+*-settings.json
+*.mir
+
+# Signing key: private, never commit
+keys/
+developer_key*
+*.der
+
+# Editor / OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

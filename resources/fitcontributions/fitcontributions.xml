@@ -1,0 +1,25 @@
+<resources>
+    <fitContributions>
+        <!-- Record (per-second) fields: charts -->
+        <fitField id="0" displayInChart="true" sortOrder="0" precision="0"
+                  chartTitle="@Strings.FitSpmChart" dataLabel="@Strings.FitSpmLabel"
+                  unitLabel="@Strings.FitSpmUnit" fillColor="#FF7A00" />
+        <fitField id="1" displayInChart="true" sortOrder="1" precision="1"
+                  chartTitle="@Strings.FitRollChart" dataLabel="@Strings.FitRollLabel"
+                  unitLabel="@Strings.FitDegUnit" fillColor="#2E9BFF" />
+        <fitField id="2" displayInChart="true" sortOrder="2" precision="1"
+                  chartTitle="@Strings.FitPitchChart" dataLabel="@Strings.FitPitchLabel"
+                  unitLabel="@Strings.FitDegUnit" fillColor="#36C46B" />
+        <fitField id="3" displayInChart="true" sortOrder="3" precision="1"
+                  chartTitle="@Strings.FitPeakChart" dataLabel="@Strings.FitPeakLabel"
+                  unitLabel="@Strings.FitAccelUnit" fillColor="#E0457B" />
+        <!-- Session summary -->
+        <fitField id="4" displayInActivitySummary="true" sortOrder="4" precision="1"
+                  dataLabel="@Strings.FitAvgSpmLabel" unitLabel="@Strings.FitSpmUnit" />
+        <fitField id="6" displayInActivitySummary="true" sortOrder="6" precision="0"
+                  dataLabel="@Strings.FitStrokesLabel" unitLabel="@Strings.FitStrokesUnit" />
+        <!-- Lap -->
+        <fitField id="5" displayInActivityLaps="true" sortOrder="5" precision="1"
+                  dataLabel="@Strings.FitLapSpmLabel" unitLabel="@Strings.FitSpmUnit" />
+    </fitContributions>
+</resources>

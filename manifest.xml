@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<!-- Connect IQ manifest (format v3). Watch app: needs raw accelerometer + custom screens. -->
+<iq:manifest version="3" xmlns:iq="http://www.garmin.com/xml/connectiq">
+    <iq:application id="46662644313041a4b3888ad693e03a8a"
+                    type="watch-app"
+                    name="@Strings.AppName"
+                    entry="RowingApp"
+                    launcherIcon="@Drawables.LauncherIcon"
+                    minApiLevel="4.0.0">
+        <iq:products>
+            <iq:product id="fr265"/>
+            <iq:product id="fr265s"/>
+        </iq:products>
+        <iq:permissions>
+            <iq:uses-permission id="Sensor"/>
+            <iq:uses-permission id="Positioning"/>
+            <iq:uses-permission id="Fit"/>
+            <iq:uses-permission id="FitContributor"/>
+            <iq:uses-permission id="UserProfile"/>
+        </iq:permissions>
+        <iq:languages>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+        <iq:barrels/>
+    </iq:application>
+</iq:manifest>
